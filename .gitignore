@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Build outputs & caches
+dist/
+dist-ssr/
+*.local
+*.tsbuildinfo
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Editor & OS files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+Thumbs.db
+
+# Local Netlify & raw/nested scratch folders
+.netlify/
+assets-raw/
+new asset/
+nyve_origin/
