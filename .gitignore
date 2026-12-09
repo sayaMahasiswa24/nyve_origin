@@ -24,8 +24,7 @@ npm-debug.log*
 .DS_Store
 Thumbs.db
 
-# Local Netlify & raw/nested scratch folders
+# Local Netlify & raw scratch folders
 .netlify/
 assets-raw/
 new asset/
-nyve_origin/
